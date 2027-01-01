@@ -5,10 +5,10 @@ import { images } from './images';
 export const lookbook = [
   { id: 'lb-01', image: images.look[0], productId: 'puffer-white-06', title: 'پافر سفید ۰۶', tag: 'FRONT / 01' },
   { id: 'lb-02', image: images.look[1], productId: 'bomber-02', title: 'بامبر اورسایز ۰۲', tag: 'FRONT / 02' },
-  { id: 'lb-03', image: images.look[2], productId: 'jacket-05', title: 'کاپشن فانل ۰۵', tag: 'FRONT / 03' },
-  { id: 'lb-04', image: images.look[3], productId: 'parka-03', title: 'پارکای زره ۰۳', tag: 'BACK / 04' },
+  { id: 'lb-03', image: images.teeMen, productId: 'tee-07', title: 'تیشرت اورسایز ۰۷', tag: 'FRONT / 03' },
+  { id: 'lb-04', image: images.trousers, productId: 'trousers-08', title: 'شلوار کارگو ۰۸', tag: 'BACK / 04' },
   { id: 'lb-05', image: images.look[4], productId: 'puffer-armor-01', title: 'پافر زره ۰۱', tag: 'BACK / 05' },
-  { id: 'lb-06', image: images.look[5], productId: 'coat-04', title: 'پالتوی ساختاریافته ۰۴', tag: 'BACK / 06' },
+  { id: 'lb-06', image: images.teeWomen, productId: 'tee-women-09', title: 'تیشرت اورسایز زنانه ۰۹', tag: 'BACK / 06' },
 ];
 
 export const stripThumbs = [
