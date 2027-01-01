@@ -21,7 +21,10 @@ All images are local files in `src/assets/images/` and are referenced only from 
 | --- | --- | --- |
 | `pufferHero` | `puffer-hero.webp` | hero jacket |
 | `pufferArmor` | `puffer-armor.webp` | armor showcase |
-| `look` (6) | `look-01..06.webp` | lookbook ring |
+| `look` (6) | `look-01..06.webp` | lookbook ring, product galleries |
+| `teeMen` | `look-07.webp` | men's oversized T-shirt (`tee-07`) |
+| `trousers` | `look-08.webp` | cargo trousers (`trousers-08`) |
+| `teeWomen` | `look-09.webp` | women's oversized T-shirt (`tee-women-09`) |
 | `frames` (6) | `frame-01..06.webp` | product quick-view gallery |
 | `thumbs` (6) | `thumb-01..06.webp` | hero edge thumbs, footer strip, manifesto |
 

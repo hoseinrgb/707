@@ -27,7 +27,7 @@ export default function Shop() {
         <h1 className="page__title" id="shop-title">
           {cat === 'men' ? 'فروشگاه مردانه' : cat === 'women' ? 'فروشگاه زنانه' : 'فروشگاه'}
         </h1>
-        <p className="page__lead">دراپ ۰۱ — قطعات محدود زمستانی. هر قطعه یک واحد ساختاریافته است.</p>
+        <p className="page__lead">دراپ ۰۱ — از پافر و بامبر تا تیشرت و شلوار؛ قطعات محدود. هر قطعه یک واحد ساختاریافته است.</p>
       </header>
 
       <div className="shop__toolbar">
