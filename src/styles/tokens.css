@@ -1,0 +1,30 @@
+:root {
+  /* High-Voltage Noir palette */
+  --c-bg: #0a0a0a;
+  --c-bg-soft: #101010;
+  --c-ink: #ffffff;
+  --c-ink-soft: #c9c9c9;
+  --c-muted: #8a8a8a;
+  --c-dim: #5a5a5a;
+  --c-red: #e11d48;
+  --c-red-dark: #9f1239;
+  --c-line: #1a1a1a;
+  --c-line-strong: #2a2a2a;
+
+  /* Type */
+  --font-fa: 'Vazirmatn Variable', 'Vazirmatn', 'IRANSansX', Tahoma, sans-serif;
+  --font-display: 'Anton', 'Vazirmatn Variable', Impact, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --fs-micro: 0.75rem;
+  --lh-body: 1.6;
+
+  /* Layout */
+  --header-h: 64px;
+  --gutter: clamp(14px, 2.2vw, 32px);
+  --section-gap: clamp(72px, 9vw, 140px);
+  --radius: 0px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 0.45s;
+}
